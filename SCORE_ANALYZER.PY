@@ -1,3 +1,4 @@
+#Class SN: B22 Mini project1.
 #Project Specification
 #THis Program must:
 #1. Ask the user for three test scores (each between 0 an 100).
